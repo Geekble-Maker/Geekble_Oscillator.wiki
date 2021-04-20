@@ -1,7 +1,10 @@
 Welcome to Geekble_Oscillator
+
 Geekble_Oscilltor에 오신것을 환영합니다.
 
+
 Geekble_Oscillator generates pulse from 8MHz to 31.25KHz with fixed 50% duty ratio.
+
 Geekble_Oscillator는 50% 고정 Duty비를 갖는 8MHz 에서 31.25KHz까지의 펄스를 발생시킵니다.
 
 This Library occupies Timer Counter 2, which will affect the functions or library depend on Timer Counter 2.
