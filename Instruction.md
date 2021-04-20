@@ -3,12 +3,18 @@ Welcome to Geekble_Oscillator
 Geekble_Oscilltor에 오신것을 환영합니다.
 
 
+
 Geekble_Oscillator generates pulse from 8MHz to 31.25KHz with fixed 50% duty ratio.
 
 Geekble_Oscillator는 50% 고정 Duty비를 갖는 8MHz 에서 31.25KHz까지의 펄스를 발생시킵니다.
 
+
+
 This Library occupies Timer Counter 2, which will affect the functions or library depend on Timer Counter 2.
+
 이 라이브러는 Timer Counter 2를 사용합니다. 따라서 Timer Counter 2를 사용하는 다른 기능 또는 라이브러리에 영향을 미칩니다.
+
+
 
 
 Instruction
@@ -26,6 +32,9 @@ void Divide_8MHz_by(uint16_t Divide_Variable);
 // If On_Off = 1, Output Frequency will generated on Digital pin 11             // On_Off = 1인 경우, Digital pin 11에서 출력주파수가 발생합니다.
 // If On_Off = 0, Timer Counter Stop, Digital pin 11 return to normal operation // On_Off = 0인 경우, 타이머카운터가 정지합니다. Digital pin 11은 기본 pin으로 동작합니다.
 void Run(uint8_t On_Off);
+
+
+
 
 
 Example
